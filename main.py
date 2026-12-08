@@ -5,6 +5,9 @@ done without running the tests or admitting what they could not verify.
 Standard library only.
 """
 
+# Output: entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
+# Deterministic: same sentence every run, no randomness or timestamps.
+
 import os
 
 SENTENCE = (
